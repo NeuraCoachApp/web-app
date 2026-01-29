@@ -34,7 +34,7 @@
     "eslint": "^8.56.0",
     "eslint-config-next": "14.0.4",
     "postcss": "^8.4.32",
-    "supabase": "^2.39.2",
+    "supabase": "^2.72.9",
     "tailwindcss": "^3.3.6",
     "typescript": "^5.3.3"
   }
